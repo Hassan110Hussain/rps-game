@@ -4,6 +4,12 @@
     text-align: center;
 }
 
+body {
+    background-color: #0a0a0a;
+    color: #fff;
+    min-height: 100vh;
+}
+
 h1 {
     background-color: #081b31;
     color: #fff;
@@ -25,7 +31,8 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
-   
+    background-color: #1a1a2e;
+    border: 2px solid #2a2a4a;
 }
 
 img {
@@ -51,6 +58,7 @@ img {
     font-size: 2rem;
     margin-top: 3rem;
     gap: 5rem;
+    color: #ccc;
 }
 
 #user-score,
@@ -69,4 +77,56 @@ img {
     display: inline;
     padding: 1rem;
     border-radius: 1rem;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes highlight {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7);
+    }
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 20px 10px rgba(255, 215, 0, 0.3);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
+    }
+}
+
+.controls {
+    margin-top: 3rem;
+}
+
+#reset-btn {
+    background-color: #ff6b6b;
+    color: #fff;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#reset-btn:hover {
+    background-color: #ff5252;
+}
+
+.round-info {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+    color: #888;
 }
